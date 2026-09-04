@@ -12039,10 +12039,10 @@ save_
 save_space_group.multiplicity
 
     _definition.id                '_space_group.multiplicity'
-    _definition.update            2021-03-01
+    _definition.update            2026-09-01
     _description.text
 ;
-    Number of unique symmetry elements in the space group.
+    Number of unique symmetry operations in the space group.
 ;
     _name.category_id             space_group
     _name.object_id               multiplicity
@@ -26289,6 +26289,8 @@ save_atom_type_scat.exponential_polynomial_coefs
 
     where s = sin(θ)/λ, θ is the diffraction angle and λ is the wavelength
     of the incident radiation in angstroms.
+
+    Ref: Thorkildsen, G. (2023). Acta Cryst. A79, 318–330.
 ;
     _name.category_id             atom_type_scat
     _name.object_id               exponential_polynomial_coefs
@@ -26383,6 +26385,8 @@ save_atom_type_scat.gaussian_as
 
     See also: _atom_type_scat.Gaussian_bs
               _atom_type_scat.Gaussian_c
+
+    Ref: Thorkildsen, G. (2023). Acta Cryst. A79, 318–330.
 ;
     _name.category_id             atom_type_scat
     _name.object_id               Gaussian_as
@@ -29690,7 +29694,7 @@ save_
        Changed the purpose of the _diffrn_radiation_wavelength.id data item
        from 'Encode' to 'Key'.
 ;
-         3.3.0                    2026-07-20
+         3.3.0                    2026-09-01
 ;
        Expanded available form factor parameterisations, added support for
        isotopes and symmforms for atom sites. More details can be added
@@ -29770,6 +29774,13 @@ save_
        _space_group.transform_Qq_xyz from symCIF to SPACE_GROUP.
 
        Remove _exptl_crystal.id as it is present in multiblock dictionary.
+
+       Changed 'elements' to 'operations' in _space_group.multiplicity.
+
+       _reflns_shell.d_res_limits is not the key to the category.
+
+       Added Thorkildsen reference to _atom_type_scat.Gaussian_coefs
+       and _atom_type_scat.exponential_polynomial_coefs.
 ;
          3.4.0-dev                2026-09-11
 ;
