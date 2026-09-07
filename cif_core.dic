@@ -15647,7 +15647,7 @@ save_audit.block_doi
     and permits the association of related current data in a
     structured extensible way. A DOI is an implementation
     of the Internet concepts of Uniform Resource Name and
-    Universal Resource Locator managed according to the
+    Uniform Resource Locator managed according to the
     specifications of the International DOI Foundation
     (see https://www.doi.org/).
 ;
@@ -15737,11 +15737,11 @@ save_audit.schema
       _enumeration_set.detail
          'Base'
 ;
-         Original Core CIF schema.
+         Original core CIF schema.
 ;
          'Space group tables'
 ;
-         space_group category is looped.
+         SPACE_GROUP category is looped.
 ;
          'Entry'
 ;
@@ -15834,8 +15834,11 @@ save_audit_author.email
 ;
     The electronic mail address of an author of the data block, in a form
     recognizable to international networks. The format of e-mail addresses is
-    given in Section 3.4, Address Specification, of Internet Message Format,
-    RFC 2822, P. Resnick (Editor), Network Standards Group, April 2001.
+    given in RFC 2822.
+
+    Ref: Resnick, P. (2001). Internet Message Format. RFC 2822.
+    Section 3.4, Address Specification.
+    https://www.rfc-editor.org/rfc/rfc2822
 ;
     _name.category_id             audit_author
     _name.object_id               email
@@ -15854,14 +15857,13 @@ save_
 save_audit_author.fax
 
     _definition.id                '_audit_author.fax'
-    _definition.update            2023-06-02
+    _definition.update            2026-09-07
     _description.text
 ;
     Facsimile telephone number of an author of the data block.
-    The recommended style is the international dialing prefix, followed
-    by the area code in parentheses, followed by the local number with
-    no spaces. The earlier convention of including the international
-    dialing prefix in parentheses is no longer recommended.
+    The recommended style starts with the international dialling prefix,
+    followed, where appropriate, by the area code in parentheses,
+    followed by the local number with no spaces.
 ;
     _name.category_id             audit_author
     _name.object_id               fax
@@ -15869,11 +15871,7 @@ save_audit_author.fax
     _type.source                  Recorded
     _type.container               Single
     _type.contents                Text
-
-    loop_
-      _description_example.case
-         12(34)9477334
-         12()349477334
+    _description_example.case     44(20)79461243
 
 save_
 
@@ -15957,15 +15955,14 @@ save_
 save_audit_author.phone
 
     _definition.id                '_audit_author.phone'
-    _definition.update            2023-06-02
+    _definition.update            2026-09-07
     _description.text
 ;
     Telephone number of an author of the data block.
-    The recommended style is the international dialing prefix,
-    followed by the area code in parentheses, followed by the
-    local number and any extension number prefixed by 'x', with
-    no spaces. The earlier convention of including the international
-    dialing prefix in parentheses is no longer recommended.
+    The recommended style starts with the international dialling prefix,
+    followed, where appropriate, by the area code in parentheses,
+    followed by the local number and any extension number prefixed
+    by 'x', with no spaces.
 ;
     _name.category_id             audit_author
     _name.object_id               phone
@@ -15976,9 +15973,11 @@ save_audit_author.phone
 
     loop_
       _description_example.case
-         12(34)9477330
-         12()349477330
-         12(34)9477330x5543
+      _description_example.detail
+         44(161)4962345           'UK phone (Manchester area)'
+         44(20)79466789x227       'UK phone (London area) with extension'
+         447700900123             'UK mobile phone (country code 44)'
+         61491570156              'Australia mobile phone (country code 61)'
 
 save_
 
@@ -15991,7 +15990,7 @@ save_AUDIT_AUTHOR_ROLE
     _description.text
 ;
     The category of data items used to describe the role that
-    authors took in the production of the dataset.
+    authors took in the production of the data set.
 ;
     _name.category_id             AUDIT
     _name.object_id               AUDIT_AUTHOR_ROLE
@@ -16071,7 +16070,7 @@ save_audit_author_role.role
 ;
          software
 ;
-         Developed bespoke software for specialised data processing and/or
+         Developed bespoke software for specialized data processing and/or
          analysis.
 ;
          submission
@@ -16111,8 +16110,8 @@ save_AUDIT_CONFORM
     _definition.update            2021-06-29
     _description.text
 ;
-    The category of data items used describe dictionary versions
-    by which data names in the current data block are conformant.
+    The category of data items used to describe the dictionary versions
+    against which data names in the current data block are conformant.
 ;
     _name.category_id             AUDIT
     _name.object_id               AUDIT_CONFORM
@@ -16127,7 +16126,7 @@ save_audit_conform.dict_doi
     _description.text
 ;
     The digital object identifier (DOI) registered to identify
-    a CIF dictionary to which data names in this data block are
+    a CIF dictionary against which data names in this data block are
     conformant. This should resolve to a machine-readable dictionary
     and not to a descriptive landing page.
 
@@ -16137,7 +16136,7 @@ save_audit_conform.dict_doi
     and permits the association of related current data in a
     structured extensible way. A DOI is an implementation
     of the Internet concepts of Uniform Resource Name and
-    Universal Resource Locator managed according to the
+    Uniform Resource Locator managed according to the
     specifications of the International DOI Foundation
     (see https://www.doi.org/).
 ;
@@ -16196,7 +16195,7 @@ save_audit_conform.dict_version
     _definition.update            2021-11-04
     _description.text
 ;
-    Code for the version of data dictionary defining data names
+    Code for the version of the data dictionary defining data names
     used in this file.
 ;
     _name.category_id             audit_conform
@@ -16217,13 +16216,13 @@ save_AUDIT_CONTACT_AUTHOR
     _description.text
 ;
     The category of data items used for details of the author(s) of the
-    dataset to whom correspondence about crystallographic details
+    data set to whom correspondence about crystallographic details
     should be addressed.
     This audit contact author list may include authors from
     the PUBL_CONTACT_AUTHOR category, i.e. author(s) submitting
-    and responsible for the manuscript associated with the dataset.
+    and responsible for the manuscript associated with the data set.
     Authors associated with individual data blocks within
-    this dataset can be declared using the AUDIT_AUTHOR category.
+    this data set can be declared using the AUDIT_AUTHOR category.
 ;
     _name.category_id             AUDIT
     _name.object_id               AUDIT_CONTACT_AUTHOR
@@ -16238,7 +16237,7 @@ save_audit_contact_author.address
     _definition.update            2019-01-09
     _description.text
 ;
-    The mailing address of the author of the dataset to whom
+    The mailing address of the author of the data set to whom
     correspondence about crystallographic details should be addressed.
 ;
     _name.category_id             audit_contact_author
@@ -16265,14 +16264,16 @@ save_audit_contact_author.email
     _definition.update            2012-11-29
     _description.text
 ;
-    The electronic mail (e-mail) address of the author of the dataset
+    The electronic mail (e-mail) address of the author of the data set
     to whom correspondence about crystallographic details should be
     addressed.
     The email address should be given in a form recognizable to
     international networks. The format of e-mail addresses is given
-    in Section 3.4, Address Specification, of Internet Message
-    Format, RFC 2822, P. Resnick (Editor), Network Standards Group,
-    April 2001.
+    in RFC 2822.
+
+    Ref: Resnick, P. (2001). Internet Message Format. RFC 2822.
+    Section 3.4, Address Specification.
+    https://www.rfc-editor.org/rfc/rfc2822
 ;
     _name.category_id             audit_contact_author
     _name.object_id               email
@@ -16292,16 +16293,14 @@ save_audit_contact_author.fax
 
     _definition.id                '_audit_contact_author.fax'
     _alias.definition_id          '_audit_contact_author_fax'
-    _definition.update            2012-11-29
+    _definition.update            2026-09-07
     _description.text
 ;
-    Facsimile telephone number of the author of the dataset to whom
+    Facsimile telephone number of the author of the data set to whom
     correspondence about crystallographic details should be addressed.
-    The recommended style is the international dialing prefix,
-    followed by the area code in parentheses, followed by the local
-    number with no spaces. The earlier convention of including the
-    international dialing prefix in parentheses is no longer
-    recommended.
+    The recommended style starts with the international dialling prefix,
+    followed, where appropriate, by the area code in parentheses,
+    followed by the local number with no spaces.
 ;
     _name.category_id             audit_contact_author
     _name.object_id               fax
@@ -16309,11 +16308,7 @@ save_audit_contact_author.fax
     _type.source                  Recorded
     _type.container               Single
     _type.contents                Text
-
-    loop_
-      _description_example.case
-         12(34)9477334
-         12()349477334
+    _description_example.case     44(20)79461243
 
 save_
 
@@ -16323,7 +16318,7 @@ save_audit_contact_author.id
     _definition.update            2025-07-31
     _description.text
 ;
-    Arbitrary identifier for the author of the dataset to whom
+    Arbitrary identifier for the author of the data set to whom
     correspondence about crystallographic details should be addressed.
 ;
     _name.category_id             audit_contact_author
@@ -16363,7 +16358,7 @@ save_audit_contact_author.id_iucr
     _description.text
 ;
     Identifier in the IUCr contact database of the author of the
-    dataset to whom correspondence about crystallographic details
+    data set to whom correspondence about crystallographic details
     should be addressed.
     This is the person contacted by the journal editorial staff.
     This identifier may be available from the World Directory of
@@ -16385,7 +16380,7 @@ save_audit_contact_author.id_orcid
     _definition.update            2026-06-17
     _description.text
 ;
-    Identifier in the ORCID registry of the author of the dataset
+    Identifier in the ORCID registry of the author of the data set
     to whom correspondence about crystallographic details should be
     addressed.
     ORCID is an open, non-profit, community-driven service to provide
@@ -16413,7 +16408,7 @@ save_audit_contact_author.name
     _definition.update            2023-01-10
     _description.text
 ;
-    The name of the author of the dataset to whom correspondence
+    The name of the author of the data set to whom correspondence
     about crystallographic details should be addressed.
     The family name(s), followed by a comma and including any
     dynastic components, precedes the first name(s) or initial(s).
@@ -16440,16 +16435,15 @@ save_audit_contact_author.phone
 
     _definition.id                '_audit_contact_author.phone'
     _alias.definition_id          '_audit_contact_author_phone'
-    _definition.update            2012-11-29
+    _definition.update            2026-09-07
     _description.text
 ;
-    Telephone number of the author of the dataset to whom
+    Telephone number of the author of the data set to whom
     correspondence about crystallographic details should be addressed.
-    The recommended style is the international dialing prefix,
-    followed by the area code in parentheses, followed by the
-    local number and any extension number prefixed by 'x', with
-    no spaces. The earlier convention of including the international
-    dialing prefix in parentheses is no longer recommended.
+    The recommended style starts with the international dialling prefix,
+    followed, where appropriate, by the area code in parentheses,
+    followed by the local number and any extension number prefixed
+    by 'x', with no spaces.
 ;
     _name.category_id             audit_contact_author
     _name.object_id               phone
@@ -16460,9 +16454,11 @@ save_audit_contact_author.phone
 
     loop_
       _description_example.case
-         12(34)9477330
-         12()349477330
-         12(34)9477330x5543
+      _description_example.detail
+         44(161)4962345           'UK phone (Manchester area)'
+         44(20)79466789x227       'UK phone (London area) with extension'
+         447700900123             'UK mobile phone (country code 44)'
+         61491570156              'Australia mobile phone (country code 61)'
 
 save_
 
@@ -16474,8 +16470,8 @@ save_AUDIT_DATASET
     _definition.update            2025-04-14
     _description.text
 ;
-    The CATEGORY of data items used for linking data blocks to aid in grouping
-    blocks which contain information which are interrelated.
+    The category of data items used for linking data blocks to aid in grouping
+    blocks which contain information that is interrelated.
 
     Data blocks which should be interpreted together are identified with the
     same unique _audit_dataset.id.
@@ -16488,28 +16484,28 @@ save_AUDIT_DATASET
       _description_example.case
       _description_example.detail
 ;
-         data_structure1
-         _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
-         _pd_phase.name "First phase"
-         #cell parameters and atom positions
-         #...
+       data_structure1
+       _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
+       _pd_phase.name "First phase"
+         # cell parameters and atom positions
+         # ...
 
-         data_structure2
-         _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
-         _pd_phase.id "Second phase"
-         #cell parameters and atom positions
-         #...
+       data_structure2
+       _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
+       _pd_phase.id "Second phase"
+         # cell parameters and atom positions
+         # ...
 
-         data_diffraction_data1
-         _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
-         _pd_diffractogram.id "First dataset"
-         #diffracted intensities vs angle
-         #...
+       data_diffraction_data1
+       _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
+       _pd_diffractogram.id "First data set"
+         # diffracted intensities vs angle
+         # ...
 
-         data_information
-         _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
-         #wavelength, specimen preparation, temperature, pressure...
-         #...
+       data_information
+       _audit_dataset.id  82c0a1e2-29ad-47b8-ace1-01e653e1cae8
+         # wavelength, specimen preparation, temperature, pressure...
+         # ...
 ;
 ;
          Four data blocks for a powder diffraction experiment.
@@ -16523,24 +16519,24 @@ save_AUDIT_DATASET
          relationship to each other.
 ;
 ;
-         data_structure1
-         _pd_phase.name "First phase"
-         #cell parameters and atom positions
-         #...
+       data_structure1
+       _pd_phase.name "First phase"
+         # cell parameters and atom positions
+         # ...
 
-         data_structure2
-         _pd_phase.id "Second phase"
-         #cell parameters and atom positions
-         #...
+       data_structure2
+       _pd_phase.id "Second phase"
+         # cell parameters and atom positions
+         # ...
 
-         data_diffraction_data1
-         _pd_diffractogram.id "First dataset"
-         #diffracted intensities vs angle
-         #...
+       data_diffraction_data1
+       _pd_diffractogram.id "First data set"
+         # diffracted intensities vs angle
+         # ...
 
-         data_information
-         #wavelength, specimen preparation, temperature, pressure...
-         #...
+       data_information
+         # wavelength, specimen preparation, temperature, pressure...
+         # ...
 ;
 ;
          Four data blocks for a powder diffraction experiment.
@@ -16550,26 +16546,26 @@ save_AUDIT_DATASET
          together due to contextual information.
 ;
 ;
-         data_structure1
-         _audit_dataset.id  34e58dee-900c-47cf-8f8c-1f52e5a9a3b9
-         _pd_phase.name "First phase"
-         #cell parameters and atom positions
-         #...
+       data_structure1
+       _audit_dataset.id  34e58dee-900c-47cf-8f8c-1f52e5a9a3b9
+       _pd_phase.name "First phase"
+         # cell parameters and atom positions
+         # ...
 
-         data_calibration_structure
-         loop_
-           _audit_dataset.id
+       data_calibration_structure
+       loop_
+         _audit_dataset.id
            34e58dee-900c-47cf-8f8c-1f52e5a9a3b9
            2d7ee621-d916-4302-9045-ec68f56add45
            255bb051-a3d5-43f0-8384-fa8ccb2ce3c7
-         _pd_phase.id "Calibration phase"
-         #cell parameters and atom positions
-         #...
+       _pd_phase.id "Calibration phase"
+         # cell parameters and atom positions
+         # ...
 
-         data_diffraction_data
-         _audit_dataset.id  34e58dee-900c-47cf-8f8c-1f52e5a9a3b9
-         _pd_diffractogram.id "First dataset"
-         #diffracted intensities vs angle
+       data_diffraction_data
+       _audit_dataset.id  34e58dee-900c-47cf-8f8c-1f52e5a9a3b9
+       _pd_diffractogram.id "First data set"
+         # diffracted intensities vs angle
          #...
 ;
 ;
@@ -16577,12 +16573,12 @@ save_AUDIT_DATASET
          The identical _audit_dataset.id value makes it
          clear that all data blocks are to be interpreted together as
          a whole. The presence of multiple _audit_dataset.id values for the
-         second data block indicates it is included in more than one dataset.
+         second data block indicates it is included in more than one data set.
 
          Because they have different
          _audit_dataset.id values, the diffractogram _pd_diffractogram.id
-         "First dataset" in the first example is different to the diffractogram
-         _pd_diffractogram.id "First dataset" in this example.
+         "First data set" in the first example is different from the
+         diffractogram _pd_diffractogram.id "First data set" in this example.
 ;
 
 save_
@@ -16604,10 +16600,14 @@ save_audit_dataset.id
 
     Data blocks which do not contain an _audit_dataset.id may still be related,
     depending on the presence of other data names and values. Data blocks which
-    contain different _audit_dataset.id values are not related in a CIF-sense,
+    contain different _audit_dataset.id values are not related in a CIF sense,
     even if other data names and values are common.
 
-    To ensure global uniqueness, a UUID-like identifier is suggested.
+    To ensure global uniqueness, a UUID-like identifier (Davis et al., 2024)
+    is suggested.
+
+    Reference: Davis, K., Peabody, B. & Leach, P. (2024). Universally Unique
+    IDentifiers (UUIDs). RFC9562. https://www.rfc-editor.org/info/rfc9562
 ;
     _name.category_id             audit_dataset
     _name.object_id               id
@@ -16700,20 +16700,20 @@ save_AUDIT_SUPPORT
     _audit_support.award_recipient
 
     1 'Engineering and Physical Sciences Research Council'
-    10.13039/501100000266
-    studentship 'EP-M506515-1' 'E. T. Broadhurst'
+      10.13039/501100000266
+      studentship 'EP-M506515-1' 'E. T. Broadhurst'
     2 'Swedish Funding Council'
-    ?
-    grant '2017-05333' 'M. Lightowler'
+      ?
+      grant '2017-05333' 'M. Lightowler'
     3 'Wellcome Trust'
-    10.13039/100004440
-    grant 'WT087658' 'University of Edinburgh EM facility'
+      10.13039/100004440
+      grant 'WT087658' 'University of Edinburgh EM facility'
     4 'Scottish Universities Life Sciences Alliance (SULSA)'
-    ?
-    other ? 'University of Edinburgh EM facility'
+      ?
+      other ? 'University of Edinburgh EM facility'
     5 'Harvard Medical School'
-    10.13039/100006691
-    ? ? ?
+      10.13039/100006691
+      ? ? ?
 ;
     _description_example.detail
 ;
@@ -16841,7 +16841,7 @@ save_audit_support.funding_organization_doi
     _description.text
 ;
     The Digital Object Identifier (DOI) associated with the
-    Organization providing funding support for
+    organization providing funding support for
     the data collected and analysed in the data block.
 
     The display form of the DOI may differ from the
@@ -16864,7 +16864,7 @@ save_audit_support.funding_organization_url
     _definition.update            2024-10-21
     _description.text
 ;
-    The Uniform Resource Locator (URL) associated with the funding organisation.
+    The Uniform Resource Locator (URL) associated with the funding organization.
 
     The _audit_support.funding_organization_DOI data item should be provided
     alongside this item when possible.
@@ -17143,7 +17143,7 @@ save_citation.doi
     and permits the association of related current data in a
     structured extensible way. A DOI is an implementation
     of the Internet concepts of Uniform Resource Name and
-    Universal Resource Locator managed according to the
+    Uniform Resource Locator managed according to the
     specifications of the International DOI Foundation
     (see https://www.doi.org/).
 ;
@@ -17921,7 +17921,7 @@ save_database.dataset_doi
     and permits the association of related current data in a
     structured extensible way. A DOI is an implementation
     of the Internet concepts of Uniform Resource Name and
-    Universal Resource Locator managed according to the
+    Uniform Resource Locator managed according to the
     specifications of the International DOI Foundation
     (see https://www.doi.org/).
 ;
@@ -19711,9 +19711,11 @@ save_publ_author.email
 ;
     The e-mail address of a publication author. If there is more
     than one author, this will be looped with _publ_author.name.
-    The format of e-mail addresses is given in Section 3.4, Address
-    Specification, of Internet Message Format, RFC 2822, P. Resnick
-    (Editor), Network Standards Group, April 2001.
+    The format of e-mail addresses is given in RFC 2822.
+
+    Ref: Resnick, P. (2001). Internet Message Format. RFC 2822.
+    Section 3.4, Address Specification.
+    https://www.rfc-editor.org/rfc/rfc2822
 ;
     _name.category_id             publ_author
     _name.object_id               email
@@ -19864,17 +19866,15 @@ save_publ_author.phone
 
     _definition.id                '_publ_author.phone'
     _alias.definition_id          '_publ_author_phone'
-    _definition.update            2014-06-12
+    _definition.update            2026-09-07
     _description.text
 ;
     Telephone number of a manuscript author.
 
-    The recommended style starts with the international dialing
+    The recommended style starts with the international dialling
     prefix, followed by the area code in parentheses, followed by the
     local number and any extension number prefixed by 'x',
-    with no spaces. The earlier convention of including
-    the international dialing prefix in parentheses is no longer
-    recommended.
+    with no spaces.
 ;
     _name.category_id             publ_author
     _name.object_id               phone
@@ -19885,9 +19885,11 @@ save_publ_author.phone
 
     loop_
       _description_example.case
-         12(34)9477330
-         12()349477330
-         12(34)9477330x5543
+      _description_example.detail
+         44(161)4962345           'UK phone (Manchester area)'
+         44(20)79466789x227       'UK phone (London area) with extension'
+         447700900123             'UK mobile phone (country code 44)'
+         61491570156              'Australia mobile phone (country code 61)'
 
 save_
 
@@ -20148,9 +20150,11 @@ save_publ_contact_author.email
     This is the person contacted by the journal editorial staff.
     The e-mail address should be given in a form recognizable to
     international networks. The format of e-mail addresses is given
-    in Section 3.4, Address Specification, of Internet Message
-    Format, RFC 2822, P. Resnick (Editor), Network Standards Group,
-    April 2001.
+    in RFC 2822.
+
+    Ref: Resnick, P. (2001). Internet Message Format. RFC 2822.
+    Section 3.4, Address Specification.
+    https://www.rfc-editor.org/rfc/rfc2822
 ;
     _name.category_id             publ_contact_author
     _name.object_id               email
@@ -20175,17 +20179,16 @@ save_publ_contact_author.fax
          '_publ_contact_author_fax'
          '_publ.contact_author_fax'
 
-    _definition.update            2012-11-29
+    _definition.update            2026-09-07
     _description.text
 ;
     Facsimile telephone number of the contact author(s) of the contact
     author of the associated manuscript to whom general correspondence
     should be addressed.
     This is the person contacted by the journal editorial staff.
-    The recommended style is the international dialing prefix, followed
-    by the area code in parentheses, followed by the local number with
-    no spaces. The earlier convention of including the international
-    dialing prefix in parentheses is no longer recommended.
+    The recommended style starts with the international dialling prefix,
+    followed, where appropriate, by the area code in parentheses,
+    followed by the local number with no spaces.
 ;
     _name.category_id             publ_contact_author
     _name.object_id               fax
@@ -20193,6 +20196,7 @@ save_publ_contact_author.fax
     _type.source                  Recorded
     _type.container               Single
     _type.contents                Text
+    _description_example.case     44(20)79461243
 
 save_
 
@@ -20317,17 +20321,16 @@ save_publ_contact_author.phone
          '_publ_contact_author_phone'
          '_publ.contact_author_phone'
 
-    _definition.update            2012-11-29
+    _definition.update            2026-09-07
     _description.text
 ;
     Telephone number of the contact author of the associated
     manuscript to whom general correspondence should be addressed.
     This is the person contacted by the journal editorial staff.
-    The recommended style is the international dialing prefix,
-    followed by the area code in parentheses, followed by the
-    local number and any extension number prefixed by 'x', with
-    no spaces. The earlier convention of including the international
-    dialing prefix in parentheses is no longer recommended.
+    The recommended style starts with the international dialling prefix,
+    followed, where appropriate, by the area code in parentheses,
+    followed by the local number and any extension number prefixed
+    by 'x', with no spaces.
 ;
     _name.category_id             publ_contact_author
     _name.object_id               phone
@@ -20338,9 +20341,11 @@ save_publ_contact_author.phone
 
     loop_
       _description_example.case
-         12(34)9477330
-         12()349477330
-         12(34)9477330x5543
+      _description_example.detail
+         44(161)4962345           'UK phone (Manchester area)'
+         44(20)79466789x227       'UK phone (London area) with extension'
+         447700900123             'UK mobile phone (country code 44)'
+         61491570156              'Australia mobile phone (country code 61)'
 
 save_
 
@@ -24276,7 +24281,7 @@ save_ATOM_SITES_CARTN_TRANSFORM
     _definition.update            2021-03-03
     _description.text
 ;
-    The category of data items used to describe the matrix elements
+    The category of data items which describe the matrix elements
     used to transform fractional coordinates into Cartesian coordinates
     of all atom sites in a crystal structure.
 ;
@@ -24691,7 +24696,7 @@ save_atom_sites_cartn_transform.matrix
 
     The default transformation matrix uses Rollett's axial
     assignments with cell vectors a,b,c aligned with orthogonal
-    axes X,Y,Z so that c||Z and b in plane YZ.
+    axes X,Y,Z so that c||Z and b lies in the YZ plane.
 
     Ref: Rollett, J. S. (1965). Computing Methods in Crystallography, p. 22.
     Oxford: Pergamon Press.
@@ -24892,7 +24897,7 @@ save_ATOM_SITES_FRACT_TRANSFORM
     _definition.update            2021-03-03
     _description.text
 ;
-    The category of data items used to describe the matrix elements
+    The category of data items which describe the matrix elements
     used to transform Cartesian coordinates into fractional coordinates
     of all atom sites in a crystal structure.
 ;
@@ -25241,7 +25246,7 @@ save_atom_sites_fract_transform.matrix
 
     The default transformation matrix uses Rollet's axial
     assignments with cell vectors a,b,c aligned with orthogonal
-    axes X,Y,Z so that c||Z and b in plane YZ.
+    axes X,Y,Z so that c||Z and b lies in the YZ plane.
 
     Ref: Rollett, J. S. (1965). Computing Methods in Crystallography, p. 22.
     Oxford: Pergamon Press.
@@ -25442,7 +25447,7 @@ save_ATOM_TYPE
     _definition.update            2025-07-30
     _description.text
 ;
-    The category of data items used to describe atomic type information
+    The category of data items which describe atomic type information
     used in crystallographic structure studies.
 ;
     _name.category_id             ATOM
@@ -26295,7 +26300,7 @@ save_atom_type_scat.exponential_polynomial_coefs
 
     f(s; Z) = exp[Sum(a~i~ * s^i^), i=0:N]
 
-    where s = sin(θ)/λ, θ is the diffraction angle and λ is the wavelength
+    where s = (sin θ)/λ, θ is the diffraction angle and λ is the wavelength
     of the incident radiation in angstroms.
 
     Ref: Thorkildsen, G. (2023). Acta Cryst. A79, 318–330.
@@ -26388,7 +26393,7 @@ save_atom_type_scat.gaussian_as
 
     f(s; Z) = c + Sum[a~i~ * exp(-b~i~ * s^2^), i=1:N]
 
-    where s = sin(θ)/λ, θ is the diffraction angle and λ is the wavelength
+    where s = (sin θ)/λ, θ is the diffraction angle and λ is the wavelength
     of the incident radiation in angstroms.
 
     See also: _atom_type_scat.Gaussian_bs
@@ -26961,7 +26966,7 @@ save_atom_type_scat.versus_stol_list
     Deprecated. Data items from the ATOM_SCAT_VERSUS_STOL category should be
     used instead of this item.
 
-    A table of scattering factors as a function of sin(θ)/λ (sin theta over
+    A table of scattering factors as a function of (sin θ)/λ (sin theta over
     lambda, stol). This table should be well-commented to indicate the items
     present. Regularly formatted lists are strongly recommended.
 ;
@@ -29702,7 +29707,7 @@ save_
        Changed the purpose of the _diffrn_radiation_wavelength.id data item
        from 'Encode' to 'Key'.
 ;
-         3.3.0                    2026-09-01
+         3.3.0                    2026-09-07
 ;
        Expanded available form factor parameterisations, added support for
        isotopes and symmforms for atom sites. More details can be added
@@ -29789,6 +29794,9 @@ save_
 
        Added Thorkildsen reference to _atom_type_scat.Gaussian_coefs
        and _atom_type_scat.exponential_polynomial_coefs.
+
+       Modified phone and fax definitions to support mobile numbers, and
+       updated examples with valid test numbers.
 ;
          3.4.0-dev                2026-09-11
 ;
