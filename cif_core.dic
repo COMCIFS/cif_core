@@ -29802,7 +29802,7 @@ save_
        Changed the purpose of the _diffrn_radiation_wavelength.id data item
        from 'Encode' to 'Key'.
 ;
-         3.3.0                    2026-09-07
+         3.3.0                    2026-09-11
 ;
        Expanded available form factor parameterisations, added support for
        isotopes and symmforms for atom sites. More details can be added
@@ -29892,6 +29892,8 @@ save_
 
        Modified phone and fax definitions to support mobile numbers, and
        updated examples with valid test numbers.
+
+       Updated _publ_requested.category to lates IUCr journal requirements.
 ;
          3.4.0-dev                2026-09-11
 ;
