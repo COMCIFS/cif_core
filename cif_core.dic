@@ -11,7 +11,7 @@ data_CIF_CORE
     _dictionary.title             CIF_CORE
     _dictionary.class             Instance
     _dictionary.version           3.4.0-dev
-    _dictionary.date              2026-09-11
+    _dictionary.date              2026-12-04
     _dictionary.uri
         https://raw.githubusercontent.com/COMCIFS/cif_core/main/cif_core.dic
     _dictionary.ddl_conformance   4.2.0
@@ -30045,7 +30045,7 @@ save_
        Changed the purpose of the _diffrn_radiation_wavelength.id data item
        from 'Encode' to 'Key'.
 ;
-         3.3.0                    2026-09-18
+         3.3.0                    2026-09-22
 ;
        Expanded available form factor parameterisations, added support for
        isotopes and symmforms for atom sites. More details can be added
@@ -30137,8 +30137,12 @@ save_
        updated examples with valid test numbers.
 
        Updated _publ_requested.category to latest IUCr journal requirements.
+
+       Removed _cell.diffrn_id, _cell_measurement.condition_id,
+       _cell_measurement.diffrn_id and _diffrn.id as they belong
+       logically in the multiblock dictionary.
 ;
-         3.4.0-dev                2026-09-11
+         3.4.0-dev                2026-12-04
 ;
        # Append change information below and update the above date
        # until dictionary is ready for release.
