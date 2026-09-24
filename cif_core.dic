@@ -26264,7 +26264,8 @@ save_atom_type_scat.cromer_mann_as
     See also: _atom_type_scat.Cromer_Mann_bs
               _atom_type_scat.Cromer_Mann_c
 
-    Ref: International Tables for Crystallography (2004). Vol. C, Table 6.1.1.4.
+    Reference: International Tables for Crystallography (2004).
+           Vol. C, Table 6.1.1.4.
 ;
     _name.category_id             atom_type_scat
     _name.object_id               Cromer_Mann_as
@@ -26364,7 +26365,6 @@ save_atom_type_scat.cromer_mann_b4
          {'file':templ_attr.cif  'save':cromer_mann_coeff}
          {'file':templ_enum.cif  'save':cromer_mann_b4}
         ]
-
 save_
 
 save_atom_type_scat.cromer_mann_bs
@@ -26380,7 +26380,8 @@ save_atom_type_scat.cromer_mann_bs
     See also: _atom_type_scat.Cromer_Mann_as
               _atom_type_scat.Cromer_Mann_c
 
-    Ref: International Tables for Crystallography (2004). Vol. C, Table 6.1.1.4.
+    Reference: International Tables for Crystallography (2004).
+           Vol. C, Table 6.1.1.4.
 ;
     _name.category_id             atom_type_scat
     _name.object_id               Cromer_Mann_bs
@@ -26742,7 +26743,7 @@ save_atom_type_scat.gaussian_as
 
     f(s; Z) = c + Sum[a~i~ * exp(-b~i~ * s^2^), i=1:N]
 
-    where s = (sin θ)/λ, θ is the diffraction angle and λ is the wavelength
+    where s = sin(θ)/λ, θ is the diffraction angle and λ is the wavelength
     of the incident radiation in angstroms.
 
     See also: _atom_type_scat.Gaussian_bs
@@ -26981,14 +26982,15 @@ save_
 save_atom_type_scat.hi_ang_fox_coefs
 
     _definition.id                '_atom_type_scat.hi_ang_Fox_coefs'
+    _alias.definition_id          '_atom_type_scat.hi_ang_Fox_coeffs'
     _definition.update            2023-06-16
     _description.text
 ;
     The set of Fox et al. coefficients for generating high-angle
     X-ray scattering factors: [ c0, c1, c2, c3 ]
 
-    Reference: International Tables for Crystallography (2004). Vol. C,
-         Table 6.1.1.5
+    Reference: International Tables for Crystallography (2004).
+           Vol. C, Table 6.1.1.5.
 ;
     _name.category_id             atom_type_scat
     _name.object_id               hi_ang_Fox_coefs
@@ -27087,7 +27089,8 @@ save_atom_type_scat.inv_mott_bethe_bs
     See also: _atom_type_scat.inv_mott_bethe_as
               _atom_type_scat.inv_mott_bethe_c
 
-    Ref: Thorkildsen, G. (2023). Acta Cryst. A79, 318-330.
+    References:
+         Thorkildsen, G. (2023). Acta Cryst. A79, 318-330.
          Thorkildsen, G. (2024). Acta Cryst. A80, 129-136.
          Mott, N. F. & Bragg, W. L. (1930). Proc. R. Soc. Lond. Ser. A,
          127, 658-665.
@@ -27144,7 +27147,8 @@ save_atom_type_scat.inv_mott_bethe_c
     See also: _atom_type_scat.inv_mott_bethe_as
               _atom_type_scat.inv_mott_bethe_bs
 
-    Ref: Thorkildsen, G. (2023). Acta Cryst. A79, 318-330.
+    References:
+         Thorkildsen, G. (2023). Acta Cryst. A79, 318-330.
          Thorkildsen, G. (2024). Acta Cryst. A80, 129-136.
          Mott, N. F. & Bragg, W. L. (1930). Proc. R. Soc. Lond. Ser. A,
          127, 658-665.
@@ -30170,6 +30174,21 @@ save_
 
        Updated _publ_requested.category to latest IUCr journal requirements.
 
+       Enhanced form factor parameterisations through reprovision of
+       _atom_type_scat.inv_mott_bethe_as
+       _atom_type_scat.inv_mott_bethe_bs
+       _atom_type_scat.inv_mott_bethe_c
+       _atom_type_scat.gaussian_as
+       _atom_type_scat.gaussian_bs
+       _atom_type_scat.gaussian_c
+       _atom_type_scat.cromer_mann_as
+       _atom_type_scat.cromer_mann_bs
+
+       Removed:
+       _atom_type_scat.inv_mott_bethe_coefs
+       _atom_type_scat.gaussian_coefs
+       _atom_type_scat.cromer_mann_coeffs
+
        Removed _cell.diffrn_id, _cell_measurement.condition_id,
        _cell_measurement.diffrn_id and _diffrn.id as they belong
        logically in the multiblock dictionary.
@@ -30198,19 +30217,4 @@ save_
 
        Changed the _diffrn_source.device data item enumeration value
        from 'rot_anode' to 'rot-anode'.
-
-       Enhanced form factor parameterisations through reprovision of
-       _atom_type_scat.inv_mott_bethe_as
-       _atom_type_scat.inv_mott_bethe_bs
-       _atom_type_scat.inv_mott_bethe_c
-       _atom_type_scat.gaussian_as
-       _atom_type_scat.gaussian_bs
-       _atom_type_scat.gaussian_c
-       _atom_type_scat.cromer_mann_as
-       _atom_type_scat.cromer_mann_bs
-
-       Removed:
-       _atom_type_scat.inv_mott_bethe_coefs
-       _atom_type_scat.gaussian_coefs
-       _atom_type_scat.cromer_mann_coeffs
 ;
