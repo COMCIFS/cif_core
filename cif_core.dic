@@ -20,8 +20,8 @@ data_CIF_CORE
     _description.text
 ;
     The CIF_CORE dictionary defines data items that are common to all domains
-    of crystallographic studies. These definitions are mostly used within the
-    Crystallographic Information Framework (CIF).
+    of crystallographic studies. These definitions are mostly used within
+    the Crystallographic Information Framework (CIF).
 ;
 
 save_CIF_CORE_HEAD
@@ -2488,6 +2488,7 @@ save_DIFFRN_COMPONENT_PID
 ;
     _name.category_id             DIFFRN
     _name.object_id               DIFFRN_COMPONENT_PID
+
     loop_
       _category_key.name
          '_diffrn_component_pid.PID'
@@ -6186,7 +6187,6 @@ save_diffrn_measurement.ambient_temperature_device_make
         '_diffrn_measurement.ambient_temperature_device_make'
     _alias.definition_id
         '_diffrn_measurement_ambient_temperature_device_make'
-
     _definition.update            2026-09-22
     _description.text
 ;
@@ -9189,7 +9189,6 @@ save_exptl.method_id_panet
     _type.source                  Assigned
     _type.container               Single
     _type.contents                Iri
-
     _description_example.case     http://purl.org/pan-science/PaNET/PaNET01102
     _description_example.detail
         'Data were obtained from a single-crystal X-ray diffraction experiment.'
@@ -10475,7 +10474,6 @@ save_CHEMICAL_FORMULA
 ;
     _name.category_id             CHEMICAL
     _name.object_id               CHEMICAL_FORMULA
-
     _description_example.case
 ;
        _chemical_formula.IUPAC      '[Mo (C O)4 (C18 H33 P)2]'
@@ -26392,6 +26390,7 @@ save_atom_type_scat.cromer_mann_b4
          {'file':templ_attr.cif  'save':cromer_mann_coeff}
          {'file':templ_enum.cif  'save':cromer_mann_b4}
         ]
+
 save_
 
 save_atom_type_scat.cromer_mann_bs
@@ -30225,24 +30224,4 @@ save_
 ;
        # Append change information below and update the above date
        # until dictionary is ready for release.
-
-       Specified that _audit_support.funding_organization_doi should
-       record pure DOIs without the resolver part.
-
-       Specified the differences between _audit_contact_author and
-       _publ_contact_author (responsible for dataset and manuscript,
-       respectively) in category and data name descriptions.
-
-       Updated description for category PUBL_AUTHOR.
-
-       Updated description for _publ_author.phone.
-
-       Added _audit_contact_author.id_orcid.
-
-       Added _audit_contact_author.id_iucr.
-
-       Updated description for _refine_ls.abs_structure_z-score.
-
-       Changed the _diffrn_source.device data item enumeration value
-       from 'rot_anode' to 'rot-anode'.
 ;
