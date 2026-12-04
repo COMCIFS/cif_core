@@ -2722,377 +2722,6 @@ save_diffrn_detector.make
 
 save_
 
-save_DIFFRN_MEASUREMENT
-
-    _definition.id                DIFFRN_MEASUREMENT
-    _definition.scope             Category
-    _definition.class             Set
-    _definition.update            2026-04-30
-    _description.text
-;
-    Data items in the DIFFRN_MEASUREMENT category describe the sample
-    mounting, positioning, and measurement strategy.
-;
-    _name.category_id             DIFFRACTION
-    _name.object_id               DIFFRN_MEASUREMENT
-
-save_
-
-save_diffrn_measurement.ambient_temperature_device_make
-
-    _definition.id
-        '_diffrn_measurement.ambient_temperature_device_make'
-    _alias.definition_id
-        '_diffrn_measurement_ambient_temperature_device_make'
-
-    _definition.update            2026-09-22
-    _description.text
-;
-    The make, model or name of the cooling device used during
-    intensity measurement.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               ambient_temperature_device_make
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-
-    loop_
-      _description_example.case
-         'Oxford Cryostream 800'
-         'Bruker Kryoflex II'
-
-save_
-
-save_diffrn_measurement.details
-
-    _definition.id                '_diffrn_measurement.details'
-
-    loop_
-      _alias.definition_id
-         '_diffrn_measurement_details'
-         '_diffrn.measurement_details'
-
-    _definition.update            2012-11-26
-    _description.text
-;
-    A description of special aspects of the diffraction measurement.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               details
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-    _description_example.case     '440 frames of 0.25°'
-
-save_
-
-save_diffrn_measurement.device_class
-
-    _definition.id                '_diffrn_measurement.device_class'
-
-    loop_
-      _alias.definition_id
-         '_diffrn_measurement_device'
-         '_diffrn.measurement_device_class'
-         '_diffrn_measurement.device'
-
-    _definition.update            2012-11-26
-    _description.text
-;
-    The general class of goniometer or device used to support
-    and orient the specimen.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               device_class
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-
-    loop_
-      _description_example.case
-         'three-circle diffractometer'
-         'four-circle diffractometer'
-         'κ-geometry diffractometer'
-         'oscillation camera'
-         'precession camera'
-
-save_
-
-save_diffrn_measurement.device_details
-
-    _definition.id                '_diffrn_measurement.device_details'
-
-    loop_
-      _alias.definition_id
-         '_diffrn_measurement_device_details'
-         '_diffrn.measurement_device_details'
-
-    _definition.update            2012-11-26
-    _description.text
-;
-    Details of the goniometer device used in the diffraction experiment.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               device_details
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-    _description_example.case
-        'commercial goniometer modified locally to allow for 90° θ arc'
-
-save_
-
-save_diffrn_measurement.device_make
-
-    _definition.id                '_diffrn_measurement.device_make'
-
-    loop_
-      _alias.definition_id
-         '_diffrn_measurement_device_type'
-         '_diffrn.measurement_device_make'
-         '_diffrn_measurement.device_type'
-
-    _definition.update            2013-03-07
-    _description.text
-;
-    The make, model or name of the goniometer device used.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               device_make
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-
-    loop_
-      _description_example.case
-         'Supper model q'
-         'Huber model r'
-         'Enraf-Nonius model s'
-         'home-made'
-
-save_
-
-save_diffrn_measurement.method
-
-    _definition.id                '_diffrn_measurement.method'
-
-    loop_
-      _alias.definition_id
-         '_diffrn_measurement_method'
-         '_diffrn.measurement_method'
-
-    _definition.update            2012-11-26
-    _description.text
-;
-    A description of the scan method used to measure diffraction intensities.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               method
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-    _description_example.case     'profile data from θ/2θ scans'
-
-save_
-
-save_diffrn_measurement.method_precession
-
-    _definition.id                '_diffrn_measurement.method_precession'
-    _definition.update            2024-05-15
-    _description.text
-;
-    Yes or no flag indicating if the radiation beam illuminates the sample
-    at an angle that is rotated about a precession axis.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               method_precession
-    _type.purpose                 State
-    _type.source                  Assigned
-    _type.container               Single
-    _type.contents                Code
-
-    loop_
-      _enumeration_set.state
-      _enumeration_set.detail
-         yes                      'Precession method is used.'
-         y                        'Abbreviation for "yes".'
-         no                       'Precession method is not used.'
-         n                        'Abbreviation for "no".'
-
-save_
-
-save_diffrn_measurement.rotation_mode
-
-    _definition.id                '_diffrn_measurement.rotation_mode'
-    _definition.update            2024-12-02
-    _description.text
-;
-    Code describing the technique used to sample as completely as possible
-    the accessible range of reciprocal space.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               rotation_mode
-    _type.purpose                 State
-    _type.source                  Assigned
-    _type.container               Single
-    _type.contents                Code
-
-    loop_
-      _enumeration_set.state
-      _enumeration_set.detail
-         rotation
-;
-         The detector records diffracted intensities continuously while the
-         sample is rotated.
-;
-         stepwise
-;
-         The detector records diffracted intensities while the sample
-         is stationary and the beam is either steady or performing a
-         defined motion, typically precessing around a conical surface
-         normal to the sample (precession electron diffraction).
-;
-
-save_
-
-save_diffrn_measurement.sample_tracking
-
-    _definition.id                '_diffrn_measurement.sample_tracking'
-    _definition.update            2024-07-25
-    _description.text
-;
-    Yes or no flag indicating if a tracking method to follow the
-    crystal was used in the data acquisition. Typically used to track
-    very small crystals in electron diffraction experiments.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               sample_tracking
-    _type.purpose                 State
-    _type.source                  Assigned
-    _type.container               Single
-    _type.contents                Code
-
-    loop_
-      _enumeration_set.state
-      _enumeration_set.detail
-         yes                      'A crystal tracking method is used.'
-         y                        'Abbreviation for "yes".'
-         no                       'A crystal tracking method is not used.'
-         n                        'Abbreviation for "no".'
-
-save_
-
-save_diffrn_measurement.sample_tracking_method
-
-    _definition.id                '_diffrn_measurement.sample_tracking_method'
-    _definition.update            2024-07-25
-    _description.text
-;
-    Description of the method used to follow the crystal during data collection.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               sample_tracking_method
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-    _description_example.case     'Electron-beam tracking by PyFast-ADT'
-
-save_
-
-save_diffrn_measurement.specimen_attachment_type
-
-    _definition.id                '_diffrn_measurement.specimen_attachment_type'
-    _definition.update            2023-02-06
-    _description.text
-;
-    The way in which the sample is attached to the sample holder,
-    including the type of adhesive material used if relevant. The sample
-    holder is usually wholly outside the beam, whereas the attachment
-    method may cause non-sample material to be illuminated. If the
-    attachment method is not included in the list below, 'other' should be
-    chosen and details provided in _diffrn_measurement.specimen_support.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               specimen_attachment_type
-    _type.purpose                 State
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Word
-
-    loop_
-      _enumeration_set.state
-      _enumeration_set.detail
-         epoxy
-;
-         An epoxy glue.
-;
-         oil
-;
-         An oil.
-;
-         grease
-;
-         A type of grease, for example hydrocarbon or silicone grease.
-;
-         frozen_liquid
-;
-         A frozen liquid, not water or oil.
-;
-         other
-;
-         A method not listed here.
-;
-         ice
-;
-         The specimen is frozen in place using water ice.
-;
-         mechanical
-;
-         The specimen is held in place by mechanical forces, e.g. capillary or
-         pressure cell.
-;
-
-save_
-
-save_diffrn_measurement.specimen_support
-
-    _definition.id                '_diffrn_measurement.specimen_support'
-
-    loop_
-      _alias.definition_id
-         '_diffrn_measurement_specimen_support'
-         '_diffrn.measurement_specimen_support'
-
-    _definition.update            2013-01-23
-    _description.text
-;
-    The physical device used to support the crystal during data
-    collection.
-;
-    _name.category_id             diffrn_measurement
-    _name.object_id               specimen_support
-    _type.purpose                 Describe
-    _type.source                  Recorded
-    _type.container               Single
-    _type.contents                Text
-
-    loop_
-      _description_example.case
-         'glass capillary'
-         'quartz capillary'
-         'fiber'
-         'metal loop'
-
-save_
-
 save_DIFFRN_ORIENT
 
     _definition.id                DIFFRN_ORIENT
@@ -6532,6 +6161,377 @@ save_diffrn_standard_refln.index_l
     _name.object_id               index_l
 
     _import.get                   [{'file':templ_attr.cif  'save':miller_index}]
+
+save_
+
+save_DIFFRN_MEASUREMENT
+
+    _definition.id                DIFFRN_MEASUREMENT
+    _definition.scope             Category
+    _definition.class             Set
+    _definition.update            2026-04-30
+    _description.text
+;
+    Data items in the DIFFRN_MEASUREMENT category describe the sample
+    mounting, positioning, and measurement strategy.
+;
+    _name.category_id             DIFFRACTION
+    _name.object_id               DIFFRN_MEASUREMENT
+
+save_
+
+save_diffrn_measurement.ambient_temperature_device_make
+
+    _definition.id
+        '_diffrn_measurement.ambient_temperature_device_make'
+    _alias.definition_id
+        '_diffrn_measurement_ambient_temperature_device_make'
+
+    _definition.update            2026-09-22
+    _description.text
+;
+    The make, model or name of the cooling device used during
+    intensity measurement.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               ambient_temperature_device_make
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+
+    loop_
+      _description_example.case
+         'Oxford Cryostream 800'
+         'Bruker Kryoflex II'
+
+save_
+
+save_diffrn_measurement.details
+
+    _definition.id                '_diffrn_measurement.details'
+
+    loop_
+      _alias.definition_id
+         '_diffrn_measurement_details'
+         '_diffrn.measurement_details'
+
+    _definition.update            2012-11-26
+    _description.text
+;
+    A description of special aspects of the diffraction measurement.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               details
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+    _description_example.case     '440 frames of 0.25°'
+
+save_
+
+save_diffrn_measurement.device_class
+
+    _definition.id                '_diffrn_measurement.device_class'
+
+    loop_
+      _alias.definition_id
+         '_diffrn_measurement_device'
+         '_diffrn.measurement_device_class'
+         '_diffrn_measurement.device'
+
+    _definition.update            2012-11-26
+    _description.text
+;
+    The general class of goniometer or device used to support
+    and orient the specimen.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               device_class
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+
+    loop_
+      _description_example.case
+         'three-circle diffractometer'
+         'four-circle diffractometer'
+         'κ-geometry diffractometer'
+         'oscillation camera'
+         'precession camera'
+
+save_
+
+save_diffrn_measurement.device_details
+
+    _definition.id                '_diffrn_measurement.device_details'
+
+    loop_
+      _alias.definition_id
+         '_diffrn_measurement_device_details'
+         '_diffrn.measurement_device_details'
+
+    _definition.update            2012-11-26
+    _description.text
+;
+    Details of the goniometer device used in the diffraction experiment.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               device_details
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+    _description_example.case
+        'commercial goniometer modified locally to allow for 90° θ arc'
+
+save_
+
+save_diffrn_measurement.device_make
+
+    _definition.id                '_diffrn_measurement.device_make'
+
+    loop_
+      _alias.definition_id
+         '_diffrn_measurement_device_type'
+         '_diffrn.measurement_device_make'
+         '_diffrn_measurement.device_type'
+
+    _definition.update            2013-03-07
+    _description.text
+;
+    The make, model or name of the goniometer device used.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               device_make
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+
+    loop_
+      _description_example.case
+         'Supper model q'
+         'Huber model r'
+         'Enraf-Nonius model s'
+         'home-made'
+
+save_
+
+save_diffrn_measurement.method
+
+    _definition.id                '_diffrn_measurement.method'
+
+    loop_
+      _alias.definition_id
+         '_diffrn_measurement_method'
+         '_diffrn.measurement_method'
+
+    _definition.update            2012-11-26
+    _description.text
+;
+    A description of the scan method used to measure diffraction intensities.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               method
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+    _description_example.case     'profile data from θ/2θ scans'
+
+save_
+
+save_diffrn_measurement.method_precession
+
+    _definition.id                '_diffrn_measurement.method_precession'
+    _definition.update            2024-05-15
+    _description.text
+;
+    Yes or no flag indicating if the radiation beam illuminates the sample
+    at an angle that is rotated about a precession axis.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               method_precession
+    _type.purpose                 State
+    _type.source                  Assigned
+    _type.container               Single
+    _type.contents                Code
+
+    loop_
+      _enumeration_set.state
+      _enumeration_set.detail
+         yes                      'Precession method is used.'
+         y                        'Abbreviation for "yes".'
+         no                       'Precession method is not used.'
+         n                        'Abbreviation for "no".'
+
+save_
+
+save_diffrn_measurement.rotation_mode
+
+    _definition.id                '_diffrn_measurement.rotation_mode'
+    _definition.update            2024-12-02
+    _description.text
+;
+    Code describing the technique used to sample as completely as possible
+    the accessible range of reciprocal space.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               rotation_mode
+    _type.purpose                 State
+    _type.source                  Assigned
+    _type.container               Single
+    _type.contents                Code
+
+    loop_
+      _enumeration_set.state
+      _enumeration_set.detail
+         rotation
+;
+         The detector records diffracted intensities continuously while the
+         sample is rotated.
+;
+         stepwise
+;
+         The detector records diffracted intensities while the sample
+         is stationary and the beam is either steady or performing a
+         defined motion, typically precessing around a conical surface
+         normal to the sample (precession electron diffraction).
+;
+
+save_
+
+save_diffrn_measurement.sample_tracking
+
+    _definition.id                '_diffrn_measurement.sample_tracking'
+    _definition.update            2024-07-25
+    _description.text
+;
+    Yes or no flag indicating if a tracking method to follow the
+    crystal was used in the data acquisition. Typically used to track
+    very small crystals in electron diffraction experiments.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               sample_tracking
+    _type.purpose                 State
+    _type.source                  Assigned
+    _type.container               Single
+    _type.contents                Code
+
+    loop_
+      _enumeration_set.state
+      _enumeration_set.detail
+         yes                      'A crystal tracking method is used.'
+         y                        'Abbreviation for "yes".'
+         no                       'A crystal tracking method is not used.'
+         n                        'Abbreviation for "no".'
+
+save_
+
+save_diffrn_measurement.sample_tracking_method
+
+    _definition.id                '_diffrn_measurement.sample_tracking_method'
+    _definition.update            2024-07-25
+    _description.text
+;
+    Description of the method used to follow the crystal during data collection.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               sample_tracking_method
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+    _description_example.case     'Electron-beam tracking by PyFast-ADT'
+
+save_
+
+save_diffrn_measurement.specimen_attachment_type
+
+    _definition.id                '_diffrn_measurement.specimen_attachment_type'
+    _definition.update            2023-02-06
+    _description.text
+;
+    The way in which the sample is attached to the sample holder,
+    including the type of adhesive material used if relevant. The sample
+    holder is usually wholly outside the beam, whereas the attachment
+    method may cause non-sample material to be illuminated. If the
+    attachment method is not included in the list below, 'other' should be
+    chosen and details provided in _diffrn_measurement.specimen_support.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               specimen_attachment_type
+    _type.purpose                 State
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Word
+
+    loop_
+      _enumeration_set.state
+      _enumeration_set.detail
+         epoxy
+;
+         An epoxy glue.
+;
+         oil
+;
+         An oil.
+;
+         grease
+;
+         A type of grease, for example hydrocarbon or silicone grease.
+;
+         frozen_liquid
+;
+         A frozen liquid, not water or oil.
+;
+         other
+;
+         A method not listed here.
+;
+         ice
+;
+         The specimen is frozen in place using water ice.
+;
+         mechanical
+;
+         The specimen is held in place by mechanical forces, e.g. capillary or
+         pressure cell.
+;
+
+save_
+
+save_diffrn_measurement.specimen_support
+
+    _definition.id                '_diffrn_measurement.specimen_support'
+
+    loop_
+      _alias.definition_id
+         '_diffrn_measurement_specimen_support'
+         '_diffrn.measurement_specimen_support'
+
+    _definition.update            2013-01-23
+    _description.text
+;
+    The physical device used to support the crystal during data
+    collection.
+;
+    _name.category_id             diffrn_measurement
+    _name.object_id               specimen_support
+    _type.purpose                 Describe
+    _type.source                  Recorded
+    _type.container               Single
+    _type.contents                Text
+
+    loop_
+      _description_example.case
+         'glass capillary'
+         'quartz capillary'
+         'fiber'
+         'metal loop'
 
 save_
 
