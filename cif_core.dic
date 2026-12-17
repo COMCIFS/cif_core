@@ -10,8 +10,8 @@ data_CIF_CORE
 
     _dictionary.title             CIF_CORE
     _dictionary.class             Instance
-    _dictionary.version           3.4.0-dev
-    _dictionary.date              2026-12-04
+    _dictionary.version           3.3.2-dev
+    _dictionary.date              2026-12-17
     _dictionary.uri
         https://raw.githubusercontent.com/COMCIFS/cif_core/main/cif_core.dic
     _dictionary.ddl_conformance   4.2.0
@@ -9176,12 +9176,12 @@ save_
 save_exptl.method_id_panet
 
     _definition.id                '_exptl.method_id_PaNET'
-    _definition.update            2026-02-26
+    _definition.update            2026-12-17
     _description.text
 ;
     An identifier from the PaNET ontology matching the experimental technique
     used to obtain the data. For more details, see
-    https://expands-eu.github.io/ExPaNDS-experimental-techniques-ontology/.
+    https://pan-ontologies.github.io/PaNET/.
 ;
     _name.category_id             exptl
     _name.object_id               method_id_PaNET
@@ -30226,8 +30226,10 @@ save_
 ;
        Added missing dictionary author.
 ;
-         3.4.0-dev                2026-12-04
+         3.3.2-dev                2026-12-17
 ;
        # Append change information below and update the above date
        # until dictionary is ready for release.
+
+       Updated URL in the _exptl.method_id_PaNET data item definition.
 ;
